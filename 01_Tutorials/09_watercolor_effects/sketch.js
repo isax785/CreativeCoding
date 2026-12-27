@@ -143,9 +143,9 @@ function setupTweakpane() {
   });
 }
 
-function preload() {
-  logo = loadImage('logo-horizontal.png');
-}
+// function preload() {
+//   logo = loadImage('logo-horizontal.png');
+// }
 
 function setup() {
   createCanvas(600, 600, WEBGL); // Instagram reel is 1080x1920  
@@ -192,7 +192,7 @@ function draw() {
   
   // draw the logo
   sizeDivision = 18;
-  image(logo, (width / 2) - logo.width / (sizeDivision * 2), height - 50, logo.width / sizeDivision, logo.height / sizeDivision);
+  // image(logo, (width / 2) - logo.width / (sizeDivision * 2), height - 50, logo.width / sizeDivision, logo.height / sizeDivision);
 }
 
 function apply2DTransformations() {
